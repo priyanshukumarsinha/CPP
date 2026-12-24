@@ -1,0 +1,7 @@
+# Compiled programs have no extension
+*
+!*/
+!*.*
+*.o
+*.out
+*.swp
